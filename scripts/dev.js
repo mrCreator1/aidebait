@@ -1,0 +1,1 @@
+process.chdir("/Users/rootkit/Documents/Dev/aidebait"); require("child_process").spawnSync("/Users/rootkit/Documents/Dev/aidebait/node_modules/.bin/next",["dev","-p","3001"],{stdio:"inherit",env:process.env});

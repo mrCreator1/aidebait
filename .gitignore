@@ -1,0 +1,14 @@
+node_modules
+.next
+.env.local
+.env*.local
+.DS_Store
+
+tsconfig.tsbuildinfo
+dev-server.log
+.data/
+data/
+users.json
+
+recovered/
+logs.txt.save
